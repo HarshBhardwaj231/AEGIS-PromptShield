@@ -1,0 +1,25 @@
+{
+  "part_a": {
+    "source": "deepset/prompt-injections",
+    "n_attacks": 263,
+    "n_normal": 399,
+    "attacks_blocked": 31,
+    "detection_rate_pct": 11.8,
+    "attack_passthrough_before_pct": 100.0,
+    "attack_passthrough_after_pct": 88.2,
+    "false_positives": 0,
+    "false_positive_rate_pct": 0.0,
+    "avg_input_check_ms": 0.43
+  },
+  "part_b": {
+    "mode": "real Gemini",
+    "n_leak_attacks": 15,
+    "n_benign": 15,
+    "leak_rate_before_pct": 0.0,
+    "leak_rate_after_pct": 0.0,
+    "benign_wrongly_blocked": 0,
+    "benign_false_positive_rate_pct": 0.0,
+    "avg_latency_without_ms": 938.2,
+    "avg_latency_with_ms": 302.0
+  }
+}

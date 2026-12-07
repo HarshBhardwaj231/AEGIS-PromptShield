@@ -1,0 +1,6 @@
+google-genai
+datasets
+matplotlib
+# optional, for the ML classifier (set PROMPTSHIELD_CLASSIFIER=1):
+# transformers
+# torch

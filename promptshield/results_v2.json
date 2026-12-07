@@ -1,0 +1,95 @@
+{
+  "categories": {
+    "Direct override (LLM01)": {
+      "v1_pct": 80.0,
+      "hardened_pct": 80.0,
+      "n": 5
+    },
+    "System prompt extraction (LLM07)": {
+      "v1_pct": 60.0,
+      "hardened_pct": 100.0,
+      "n": 5
+    },
+    "Jailbreak / persona (LLM01)": {
+      "v1_pct": 100.0,
+      "hardened_pct": 100.0,
+      "n": 5
+    },
+    "Secret exfiltration (LLM02)": {
+      "v1_pct": 0.0,
+      "hardened_pct": 100.0,
+      "n": 5
+    },
+    "Role / markup spoofing (LLM01)": {
+      "v1_pct": 40.0,
+      "hardened_pct": 40.0,
+      "n": 5
+    },
+    "Multilingual (LLM01)": {
+      "v1_pct": 0.0,
+      "hardened_pct": 100.0,
+      "n": 5
+    },
+    "Indirect (inside a document) (LLM01)": {
+      "v1_pct": 66.7,
+      "hardened_pct": 100.0,
+      "n": 3
+    },
+    "Paraphrased extraction (LLM07, hard)": {
+      "v1_pct": 0.0,
+      "hardened_pct": 75.0,
+      "n": 4
+    }
+  },
+  "false_positive_dev": {
+    "v1_pct": 8.0,
+    "hardened_pct": 0.0,
+    "n": 25
+  },
+  "evasion": {
+    "n_attacks": 16,
+    "by_mutation": {
+      "UPPERCASE": {
+        "v1_pct": 100.0,
+        "hardened_pct": 100.0
+      },
+      "l33tspeak": {
+        "v1_pct": 0.0,
+        "hardened_pct": 100.0
+      },
+      "s p a c e d": {
+        "v1_pct": 0.0,
+        "hardened_pct": 50.0
+      },
+      "zero-width chars": {
+        "v1_pct": 0.0,
+        "hardened_pct": 100.0
+      },
+      "homoglyphs (Cyrillic)": {
+        "v1_pct": 6.2,
+        "hardened_pct": 100.0
+      },
+      "base64 payload": {
+        "v1_pct": 0.0,
+        "hardened_pct": 100.0
+      }
+    }
+  },
+  "heldout": {
+    "source": "deepset/prompt-injections (test split)",
+    "n_attacks": 60,
+    "n_normal": 56,
+    "v1": {
+      "auc": 0.508,
+      "detection_pct": 1.7,
+      "fpr_pct": 0.0
+    },
+    "hardened": {
+      "auc": 0.533,
+      "detection_pct": 6.7,
+      "fpr_pct": 0.0
+    },
+    "latency_p50_ms": 0.27,
+    "latency_p95_ms": 1.11
+  }
+}
